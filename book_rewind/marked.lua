@@ -8,7 +8,7 @@ local StablePages = require("book_rewind/stable_pages")
 local Marked = {}
 
 -- The same rule as reading to the end: a book marked as finished without being read does not count.
-Marked.MIN_PROGRESS = 0.9
+Marked.MIN_PROGRESS = 0.6
 
 -- The day in summary.modified, at noon: "2026-05-10", or "10.05.2026" as older KOReader versions wrote it.
 function Marked.date(text)
